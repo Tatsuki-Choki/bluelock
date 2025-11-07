@@ -1,0 +1,6 @@
+# Kaseki Creative Website
+
+*.log
+.DS_Store
+node_modules/
+
